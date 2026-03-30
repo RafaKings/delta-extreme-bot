@@ -1,0 +1,19 @@
+{
+  "builds": [],
+  "confirmacoesPendentes": {},
+  "rankingMessageId": "1488210641603788971",
+  "envioMessageId": "1488210643180851301",
+  "metaMessageId": "1488211341817679893",
+  "metaChannelId": "1487518258830774484",
+  "comandosMessageId": "1488210664617934929",
+  "comandosChannelId": "1487799070775971920",
+  "admMessageId": "1488210757546934543",
+  "admChannelId": "1488198051813130281",
+  "pendentesAprovacao": {},
+  "aguardandoImagemAprovacao": {},
+  "temporadaAtual": {
+    "nome": "Temporada 1",
+    "iniciadaEm": 0
+  },
+  "historicoTemporadas": []
+}
